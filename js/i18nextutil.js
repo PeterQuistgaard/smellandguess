@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", function () {
         .use(LanguageDetector)
         .init({
             fallbackLng: 'en',
-            supportedLngs: ["da", "en"],
+            supportedLngs: ["da", "en","de"],
             debug: false,
             resources: resources
         })
