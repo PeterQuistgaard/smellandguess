@@ -1,6 +1,7 @@
 import i18next from '../lib/i18next.js';
 import LanguageDetector from '../lib/i18nextBrowserLanguageDetector.js';
 import {resources} from '../js/i18nextresources.js';
+import {langAvailableHomepage} from '../js/constants.js';
 
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -10,7 +11,8 @@ document.addEventListener("DOMContentLoaded", function () {
         .use(LanguageDetector)
         .init({
             fallbackLng: 'en',
-            supportedLngs: ["da", "en","de"],
+            //supportedLngs: ["da", "en","de"],
+            supportedLngs: langAvailableHomepage,
             debug: false,
             resources: resources
         })
