@@ -77,3 +77,7 @@
 }
 
 
+.navbar-standalone {
+  padding-top: calc(0.5rem + env(safe-area-inset-top)};
+}
+
